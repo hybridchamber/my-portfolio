@@ -1,0 +1,157 @@
+/* Tailwind CSS CDN is included in HTML */
+body {
+    font-family: 'Poppins', sans-serif;
+    scroll-behavior: smooth;
+    background: #000000;
+}
+
+.nav-link.active {
+    color: #f59e0b;
+    font-weight: 600;
+}
+
+.skill-progress {
+    transition: width 1s ease-in-out;
+}
+
+.project-image {
+    background: linear-gradient(135deg, #d97706 0%, #f59e0b 100%);
+}
+
+/* Custom Animations */
+@keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-20px); }
+}
+
+@keyframes slideInLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes spinSlow {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+/* Animation Classes */
+.animate-float {
+    animation: float 6s ease-in-out infinite;
+}
+
+.animate-slide-in-left {
+    animation: slideInLeft 0.8s ease-out forwards;
+}
+
+.animate-fade-in {
+    animation: fadeIn 0.8s ease-out forwards;
+}
+
+.animate-spin-slow {
+    animation: spinSlow 20s linear infinite;
+}
+
+.animation-delay-200 {
+    animation-delay: 0.2s;
+}
+
+.animation-delay-400 {
+    animation-delay: 0.4s;
+}
+
+.animation-delay-600 {
+    animation-delay: 0.6s;
+}
+
+.animation-delay-800 {
+    animation-delay: 0.8s;
+}
+
+.animation-delay-1000 {
+    animation-delay: 1s;
+}
+
+.animation-delay-1500 {
+    animation-delay: 1.5s;
+}
+
+.animation-delay-2000 {
+    animation-delay: 2s;
+}
+
+.animation-delay-3000 {
+    animation-delay: 3s;
+}
+
+.animation-delay-4000 {
+    animation-delay: 4s;
+}
+
+/* Ensure elements are hidden before animation */
+.animate-slide-in-left,
+.animate-fade-in {
+    opacity: 0;
+}
+
+/* Custom scrollbar for webkit browsers */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #000000;
+}
+
+::-webkit-scrollbar-thumb {
+    background: linear-gradient(to bottom, #f59e0b, #d97706);
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(to bottom, #eab308, #b45309);
+}
+
+/* Smooth transitions for all elements */
+* {
+    transition: color 0.3s ease, background-color 0.3s ease, border-color 0.3s ease;
+}
+
+/* Form input placeholder color */
+::placeholder {
+    color: #fbbf24;
+    opacity: 0.7;
+}
+
+/* Focus states for form elements */
+.form-input:focus, .form-textarea:focus {
+    background-color: rgba(75, 85, 99, 0.4);
+    border-color: rgba(245, 158, 11, 0.6);
+}
+
+/* Gold text glow effect */
+.gold-glow {
+    text-shadow: 0 0 10px rgba(245, 158, 11, 0.5),
+                 0 0 20px rgba(245, 158, 11, 0.3),
+                 0 0 30px rgba(245, 158, 11, 0.1);
+}
+
+/* Luxury border animation */
+@keyframes borderGlow {
+    0%, 100% { border-color: rgba(245, 158, 11, 0.3); }
+    50% { border-color: rgba(245, 158, 11, 0.7); }
+}
+
+.border-glow {
+    animation: borderGlow 3s ease-in-out infinite;
+}
